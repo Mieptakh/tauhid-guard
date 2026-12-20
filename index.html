@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TauhidGuard — Literasi Tauhid Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">TauhidGuard</span>
+    </div>
+    <nav aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#modul">Modul</a>
+      <a href="#simulasi">Simulasi</a>
+      <a href="#kuis">Kuis</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- BERANDA -->
+    <section id="beranda" class="page active" aria-labelledby="judul-beranda">
+      <p class="label-caps">Literasi Tauhid Digital</p>
+      <h1 id="judul-beranda">Ketahanan akidah di era algoritma.</h1>
+      <p class="lede">Platform edukasi untuk mengenali jahil tauhid, sekularisme
+        digital, dan kapitalisme religius — secara rasional, moderat, dan
+        sesuai Islam Berkemajuan.</p>
+      <a class="btn-primary" href="#modul">Mulai Belajar</a>
+    </section>
+
+    <!-- MODUL -->
+    <section id="modul" class="page" aria-labelledby="judul-modul">
+      <p class="label-caps">Modul</p>
+      <h2 id="judul-modul">Modul Tauhid</h2>
+      <div id="modul-list" class="card-grid"></div>
+      <div id="modul-detail" class="detail-panel" hidden></div>
+    </section>
+
+    <!-- SIMULASI -->
+    <section id="simulasi" class="page" aria-labelledby="judul-simulasi">
+      <p class="label-caps">Simulasi</p>
+      <h2 id="judul-simulasi">Filter Konten Digital</h2>
+      <p class="lede">Pilih konten untuk melihat analisis tauhidnya.</p>
+      <div id="simulasi-list" class="card-grid"></div>
+      <div id="simulasi-detail" class="detail-panel" hidden></div>
+    </section>
+
+    <!-- KUIS -->
+    <section id="kuis" class="page" aria-labelledby="judul-kuis">
+      <p class="label-caps">Kuis</p>
+      <h2 id="judul-kuis">Ketahanan Akidah</h2>
+      <div id="kuis-box"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
